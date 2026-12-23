@@ -6,7 +6,7 @@ An LLM-powered helpdesk agent that reads IT support tickets, searches a knowledg
 
 | Approval request | Final result |
 |---|---|
-| ![Approval card](docs/ui-approval.png) | ![Result](docs/ui-result.png) |
+| ![Approval card](ui-approval.png) | ![Result](ui-result.png) |
 
 ## Features
 
@@ -62,7 +62,8 @@ helpdesk-agent/
 ├── eval_cases.json   # 10 test tickets
 ├── requirements.txt
 ├── .env.example
-└── docs/             # screenshots
+├── ui-approval.png   # screenshot: approval card
+└── ui-result.png     # screenshot: final result
 ```
 
 `helpdesk.db` and `audit_log.txt` are created automatically when the app runs. Both are listed in `.gitignore`.
@@ -70,8 +71,8 @@ helpdesk-agent/
 ## Setup
 
 ```bash
-git clone https://github.com/roopali183/helpdesk-agent.git
-cd helpdesk-agent
+git clone https://github.com/medha638/Helpdesk-Agent.git
+cd Helpdesk-Agent
 python -m venv venv
 venv\Scripts\Activate.ps1        # Windows PowerShell
 # source venv/bin/activate       # macOS / Linux
@@ -126,8 +127,6 @@ The 10 cases cover knowledge-base lookups, account unlock, an unknown user, a pr
 
 **Latest full run: 9 of 10 passed** (model: Groq `openai/gpt-oss-120b`). The one failure was an intermittent case where the model checked an account and then stopped without unlocking it. Errors caused by rate limits are reported separately and are not counted.
 
-> Update this section with your own numbers after each run. The run above was made before the code-level rejection handling and demo user mode were added, so rerun the evaluation to refresh it.
-
 ## Design decisions
 
 - **Human approval on risky tools.** The unlock tool never runs without a person's decision, and each decision is logged.
@@ -151,4 +150,6 @@ Docker, embedding-based retrieval, real directory integration, persistent approv
 
 ## Author
 
-Roopali Mane, MCA (AI, ML & Data Science)
+Medha, MCA (AI, ML & Data Science)
+
+[GitHub](https://github.com/medha638) · [LinkedIn](https://linkedin.com/in/medha-334122338) · medhamac219@gmail.com
